@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "ANDI",
-  "description": "EEG recordings from 17 male participants performing a guided visual search task while simultaneously completing a binaurally presented auditory N-back task. The design includes a baseline condition in which the auditory stimuli were ignored, and dual-task conditions with N-back levels of 0, 1 and 2, which vary auditory working memory load. The dataset includes 64-channel BioSemi EEG with EOG and mastoid reference channels and is annotated with HED.",
-  "methods_description": "EEG was recorded with a 64-channel BioSemi ActiveTwo system at 512 Hz. Four external electrodes recorded bipolar horizontal and vertical EOG, and one external electrode on each mastoid provided reference signals. In the visual task, participants followed a red annulus and pressed a button if it stopped at a prespecified target. In the auditory task, they judged whether spoken numbers, presented about every 2 seconds, matched the number N items earlier.",
+  "description": "EEG recordings from 17 male participants performing a guided visual search task concurrently with a binaurally presented auditory N-back task at several working-memory loads. The dataset includes a baseline condition in which the auditory stimuli were ignored, and dual-task conditions with N-back levels of 0, 1 and 2. It supports research on multitasking, attention and cognitive workload.",
+  "methods_description": "EEG was recorded with a 64-channel BioSemi ActiveTwo system at 512 Hz. Four external electrodes recorded bipolar horizontal and vertical EOG, and one electrode on each mastoid provided the reference signals. In the visual task, participants followed a red annulus around the screen and pressed a button if it stopped at a prespecified target. In the auditory task, they judged whether each spoken number, presented about every 2 seconds, matched the number N positions earlier.",
   "license": "CC0",
   "dataset_type": "raw",
   "authors": {
@@ -26,12 +26,15 @@
       "term": "dual-task"
     },
     {
-      "term": "working memory"
+      "term": "Memory, Short-Term",
+      "subject_scheme": "MeSH",
+      "scheme_uri": "https://id.nlm.nih.gov/mesh/",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D008570"
     },
     {
-      "term": "Electrooculography",
+      "term": "Attention",
       "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D004585"
+      "value_uri": "http://id.nlm.nih.gov/mesh/D001288"
     }
   ],
   "related_identifiers": [
@@ -63,8 +66,8 @@
     ".json",
     ".md",
     ".set",
-    ".tsv",
-    ".yml"
+    ".tsv"
   ],
-  "source_hash": "7e59718fcd4ff52b6e35d0e7a029f5fd60ac03abcad4808ec4968dac0cac874f"
+  "resource_type_general": "Dataset",
+  "source_hash": "69d87217054bb838e49cb3ce22fd1b47d5485ead18ae1ddae4cce398604b57eb"
 }
