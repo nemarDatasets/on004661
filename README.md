@@ -10,6 +10,7 @@ The BIDS validator went from 17 errors + 767 warnings to 0 errors + 511 warnings
 
 **Task events sidecar (`task-nback_events.json`, dataset root)**
 - Rewrote the sidecar to describe the columns that actually appear in the per-recording `_events.tsv` files: `onset` (with `Units` of seconds), `duration`, `sample`, and `value`. The previous version declared only a single `value` column whose `Levels` and `HED` block listed 107 trigger codes (1, 1102, 1103, 1110, and so on) that look like they came from an earlier acquisition or a sibling dataset. Every events.tsv in this rehost uses only two codes, 10 and 11, and neither one appears as a key in the old levels block, so the validator was rejecting every cell in every events.tsv as the wrong type. Replacing the sidecar with one that matches the actual columns clears the 17 events-table errors.
+- The published version of this file is kept byte for byte as `sourcedata/task-nback_events.json`.
 - Dropped the orphan `HED` dictionary along with the unmatched `Levels`. Keeping a HED annotation whose keys never appear in the data would be misleading to anyone reading the metadata. The `value` column is now described as a free-form numeric trigger code, and the two codes actually observed (10 and 11) are noted in the column's description. If a future curator recovers the correct mapping from the original lab, a HED block keyed on 10 and 11 can be added back.
 
 **Shared recording sidecar added at the dataset root (`task-nback_eeg.json`, new)**
