@@ -1,3 +1,9 @@
+1.0.2 2026-12-30
+  - task-nback_events.json: rewritten; describes onset, duration, sample and value. The 107 old levels and their HED tags are gone, because none of them occurs in the event tables, which hold only the codes 10 and 11. The published file is kept byte for byte as sourcedata/task-nback_events.json.
+  - task-nback_eeg.json: new, with values that hold for all 17 recordings.
+  - 17 sub-*/eeg/*_channels.tsv: type n/a -> EEG and units n/a -> uV.
+  - dataset_description.json: DatasetType "raw" added; BIDSVersion 1.8.0 -> 1.11.1; an empty entry removed from ReferencesAndLinks; Version 1.0.0 -> 1.0.2.
+  - README.md: new section "NEMAR curation changes" at the end. No recording or event table changed.
 1.1.0 2024-09-06
   - updated description in readme
 1.0.1 2023-11-14
